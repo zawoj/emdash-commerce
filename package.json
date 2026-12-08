@@ -33,13 +33,13 @@
     "test:e2e:install": "playwright install chromium"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.14.0",
+    "@axe-core/playwright": "^4.14.1",
     "@changesets/changelog-github": "^1.0.1",
-    "@changesets/cli": "^3.0.3",
+    "@changesets/cli": "^3.1.0",
     "@playwright/test": "^1.65.1",
     "@types/node": "^24.19.2",
     "nx": "22.7.0",
-    "oxlint": "1.94.0",
+    "oxlint": "1.96.0",
     "sharp": "0.34.5",
     "typescript": "6.0.3"
   },
